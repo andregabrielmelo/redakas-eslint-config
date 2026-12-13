@@ -1,0 +1,8 @@
+<h1>{{ greeting() }}, {{ count() }} shoppers</h1>
+<ul>
+  @for (shopper of shoppers(); track shopper.id) {
+    <li>
+      <button type="button" (click)="rename(shopper)">{{ label(shopper) }}</button>
+    </li>
+  }
+</ul>

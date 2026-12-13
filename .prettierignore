@@ -1,0 +1,4 @@
+package-lock.json
+CHANGELOG.md
+# Break the rules on purpose: check-configs.mjs expects ESLint to report them.
+test/angular-app/fixtures/
